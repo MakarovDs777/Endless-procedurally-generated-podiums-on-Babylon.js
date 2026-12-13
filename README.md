@@ -31,3 +31,7 @@
 Бесконечные процедурные подиумы в ряд с номерами по X оси.
 
 [Podiums on Babylon.js (Version 7 - Endless procedural podiums in a row with numbers on the X axis) | Babylon.js Playground](https://playground.babylonjs.com/#MZIJGQ)
+
+С множеством картинок base64 внизу с номерами по X оси только генерирующиеся версия.
+
+[Podiums on Babylon.js (Version 8 - Endless procedural podiums in a row with numbers on the X axis Base64 More images) | Babylon.js Playground](https://playground.babylonjs.com/#KFNLVF)
